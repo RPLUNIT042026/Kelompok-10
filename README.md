@@ -40,7 +40,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/level-select.svg" alt="Level Select" width="100%"/>
+  <img src="assets/level-select.png" alt="Level Select" width="100%"/>
 </p>
 
 ---
